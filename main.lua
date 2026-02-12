@@ -6,18 +6,18 @@ print("The uppercase version of the word is: " .. string.upper(word))
 --2
 io.write("Enter number 1: ")
 local num1 = tonumber(io.read())
-tonumber(num1)
 
 while num1 == nil do
     io.write("Please enter a valid number: ")
-    num1 = tonumber(io.read())
+    num1 = tonumber("12")
 end
 io.write("Enter number 2: ")
-local num2 = tonumber(io.read())
+local num2 = tonumber("10")
+
 
 while num2 == nil do
-    io.write("Please enter a valid number: ")
-    num2 = tonumber(io.read())
+   io.write("Please enter a valid number: ")
+   num2 = tonumber(io.read())
 end
 
 local total = num1 + num2
@@ -47,7 +47,7 @@ while true do
 end
 
 --4
-io.write("Enter an maximum number to generate a random number: ")
+io.write("Enter a maximum number to generate a random number: ")
 local max = tonumber(io.read())
 while max == nil do
     io.write("Please enter a valid number: ")
