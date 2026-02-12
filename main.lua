@@ -6,6 +6,7 @@ print("The uppercase version of the word is: " .. string.upper(word))
 --2
 io.write("Enter number 1: ")
 local num1 = tonumber(io.read())
+tonumber(num1)
 
 while num1 == nil do
     io.write("Please enter a valid number: ")
