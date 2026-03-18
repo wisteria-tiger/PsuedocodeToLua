@@ -14,7 +14,6 @@ end
 io.write("Enter number 2: ")
 local num2 = tonumber("10")
 
-
 while num2 == nil do
    io.write("Please enter a valid number: ")
    num2 = tonumber(io.read())
